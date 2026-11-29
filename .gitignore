@@ -1,0 +1,14 @@
+# Build artifacts
+bin/
+obj/
+
+# Decompiled game code and extracted game data - never publish these
+decompiled/
+dist/
+tools/*.json
+tools/*.il.txt
+tools/out/
+
+# Local scratch
+*.user
+.vs/

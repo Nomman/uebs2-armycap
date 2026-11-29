@@ -135,6 +135,11 @@ UI layout (via [UnityPy](https://github.com/K0lb3/UnityPy)) during development.
 - [BepInEx](https://github.com/BepInEx/BepInEx) / [HarmonyX](https://github.com/BepInEx/HarmonyX) — mod loading and runtime patching
 - [ILSpy](https://github.com/icsharpcode/ILSpy) — decompilation for research
 - [UnityPy](https://github.com/K0lb3/UnityPy) — Unity asset inspection for research
+- [Mimo 2.6 pro](https://mimo.mi.com/models/en-US/mimo-v2.6-pro) - The AI model which did all the work
+
+## AI disclaimer
+
+I know that not everyone likes AI, thus I want to be honest and say: Yes, I did use AI to create this mod. Mainly Xiaomi's Mimo 2.6 pro model. (Cost me a total of $3.19, wow!)
 
 ## License
 

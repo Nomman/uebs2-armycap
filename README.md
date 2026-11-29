@@ -115,6 +115,10 @@ The game's `Assembly-CSharp.dll` is patched at runtime with Harmony
 The `tools\` folder contains the Python scripts that were used to inspect the game's
 UI layout (via [UnityPy](https://github.com/K0lb3/UnityPy)) during development.
 
+## Good to know
+
+- **Loading times** — If you max out on 36 different kinds of units, it's not uncommon for the game to be stuck on 99% for several minutes before actually launching onto the map. Once started, I've not noticed any performance issues.
+
 ## Troubleshooting
 
 - **Nothing happens / no mod features** — open `BepInEx\LogOutput.log` in the game
